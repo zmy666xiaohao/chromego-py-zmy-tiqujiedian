@@ -19,192 +19,10 @@ dns:
       - 240.0.0.0/4
       - 0.0.0.0/32
 proxies:
-  - name: https://alvin9999.com                     
-    type: hysteria2
-    server: 2001:bc8:32d7:17b::17
-    port: 22000
-    password: "dongtaiwang.com"
-    sni: "www.microsoft.com"
-    skip-cert-verify: true
-    alpn:
-      - h3
-    udp: true
-proxy-groups:
-  - name: 🚀 节点选择
-    type: select
-    proxies:
-      - ♻️ 自动选择
-      - DIRECT
-      - https://alvin9999.com
-  - name: ♻️ 自动选择
-    type: fallback              
-    url: "https://www.gstatic.com/generate_204"
-    interval: 5
-    proxies:
-      - https://alvin9999.com
-  - name: 🌍 国外媒体
-    type: select
-    proxies:
-      - 🚀 节点选择
-      - ♻️ 自动选择
-      - 🎯 全球直连
-      - https://alvin9999.com
-  - name: 📲 电报信息
-    type: select
-    proxies:
-      - 🚀 节点选择
-      - 🎯 全球直连
-      - https://alvin9999.com
-  - name: Ⓜ️ 微软服务
-    type: select
-    proxies:
-      - 🎯 全球直连
-      - 🚀 节点选择
-      - https://alvin9999.com
-  - name: 🍎 苹果服务
-    type: select
-    proxies:
-      - 🚀 节点选择
-      - 🎯 全球直连
-      - https://alvin9999.com
-  - name: 🎯 全球直连
-    type: select
-    proxies:
-      - DIRECT
-      - 🚀 节点选择
-      - ♻️ 自动选择
-  - name: 🛑 全球拦截
-    type: select
-    proxies:
-      - REJECT
-      - DIRECT
-  - name: 🍃 应用净化
-    type: select
-    proxies:
-      - REJECT
-      - DIRECT
-  - name: 🐟 漏网之鱼
-    type: select
-    proxies:
-      - 🚀 节点选择
-      - 🎯 全球直连
-      - ♻️ 自动选择
-      - https://alvin9999.com
-rules:
-  - MATCH,🚀 节点选择
-
-
-
-secret: https://alvin9999.com
-mixed-port: 7890
-allow-lan: false
-log-level: info
-dns:
-  enabled: true
-  nameserver:
-    - 119.29.29.29
-    - 223.5.5.5
-  fallback-filter:
-    geoip: false
-    ipcidr:
-      - 240.0.0.0/4
-      - 0.0.0.0/32
-proxies:
-  - name: https://alvin9999.com                     
-    type: hysteria2
-    server: 2001:bc8:32d7:17b::16
-    port: 22000
-    password: "dongtaiwang.com"
-    sni: "www.microsoft.com"
-    skip-cert-verify: true
-    alpn:
-      - h3
-    udp: true
-proxy-groups:
-  - name: 🚀 节点选择
-    type: select
-    proxies:
-      - ♻️ 自动选择
-      - DIRECT
-      - https://alvin9999.com
-  - name: ♻️ 自动选择
-    type: fallback              
-    url: "https://www.gstatic.com/generate_204"
-    interval: 5
-    proxies:
-      - https://alvin9999.com
-  - name: 🌍 国外媒体
-    type: select
-    proxies:
-      - 🚀 节点选择
-      - ♻️ 自动选择
-      - 🎯 全球直连
-      - https://alvin9999.com
-  - name: 📲 电报信息
-    type: select
-    proxies:
-      - 🚀 节点选择
-      - 🎯 全球直连
-      - https://alvin9999.com
-  - name: Ⓜ️ 微软服务
-    type: select
-    proxies:
-      - 🎯 全球直连
-      - 🚀 节点选择
-      - https://alvin9999.com
-  - name: 🍎 苹果服务
-    type: select
-    proxies:
-      - 🚀 节点选择
-      - 🎯 全球直连
-      - https://alvin9999.com
-  - name: 🎯 全球直连
-    type: select
-    proxies:
-      - DIRECT
-      - 🚀 节点选择
-      - ♻️ 自动选择
-  - name: 🛑 全球拦截
-    type: select
-    proxies:
-      - REJECT
-      - DIRECT
-  - name: 🍃 应用净化
-    type: select
-    proxies:
-      - REJECT
-      - DIRECT
-  - name: 🐟 漏网之鱼
-    type: select
-    proxies:
-      - 🚀 节点选择
-      - 🎯 全球直连
-      - ♻️ 自动选择
-      - https://alvin9999.com
-rules:
-  - MATCH,🚀 节点选择
-
-
-
-secret: https://alvin9999.com
-mixed-port: 7890
-allow-lan: false
-log-level: info
-dns:
-  enabled: true
-  nameserver:
-    - 119.29.29.29
-    - 223.5.5.5
-  fallback-filter:
-    geoip: false
-    ipcidr:
-      - 240.0.0.0/4
-      - 0.0.0.0/32
-proxies:
   - name: https://alvin9999.com
     type: hysteria
     server: 62.210.70.191 
-    port: 24667
+    port: 33221
     auth-str: dongtaiwang.com
     sni: bing.com
     skip-cert-verify: true
@@ -296,7 +114,7 @@ proxies:
   - name: https://alvin9999.com
     type: hysteria
     server: 62.210.70.191 
-    port: 24667
+    port: 33221
     auth-str: dongtaiwang.com
     sni: bing.com
     skip-cert-verify: true
@@ -385,16 +203,18 @@ dns:
       - 240.0.0.0/4
       - 0.0.0.0/32
 proxies:
-  - name: https://alvin9999.com                     
-    type: hysteria2
-    server: 2001:bc8:32d7:17b::17
-    port: 22000
-    password: "dongtaiwang.com"
-    sni: "www.microsoft.com"
+  - name: https://alvin9999.com
+    type: hysteria
+    server: 62.210.70.191 
+    port: 33221
+    auth-str: dongtaiwang.com
+    sni: bing.com
     skip-cert-verify: true
     alpn:
       - h3
-    udp: true
+    protocol: udp
+    up: "11 Mbps"
+    down: "55 Mbps"
 proxy-groups:
   - name: 🚀 节点选择
     type: select
@@ -458,7 +278,6 @@ proxy-groups:
       - https://alvin9999.com
 rules:
   - MATCH,🚀 节点选择
-
 
 
 secret: https://alvin9999.com
@@ -476,16 +295,18 @@ dns:
       - 240.0.0.0/4
       - 0.0.0.0/32
 proxies:
-  - name: https://alvin9999.com                     
-    type: hysteria2
-    server: 2001:bc8:32d7:17b::11
-    port: 22000
-    password: "dongtaiwang.com"
-    sni: "www.microsoft.com"
+  - name: https://alvin9999.com
+    type: hysteria
+    server: 62.210.70.191 
+    port: 33221
+    auth-str: dongtaiwang.com
+    sni: bing.com
     skip-cert-verify: true
     alpn:
       - h3
-    udp: true
+    protocol: udp
+    up: "11 Mbps"
+    down: "55 Mbps"
 proxy-groups:
   - name: 🚀 节点选择
     type: select
@@ -549,7 +370,6 @@ proxy-groups:
       - https://alvin9999.com
 rules:
   - MATCH,🚀 节点选择
-
 
 
 secret: https://alvin9999.com
@@ -567,16 +387,18 @@ dns:
       - 240.0.0.0/4
       - 0.0.0.0/32
 proxies:
-  - name: https://alvin9999.com                     
-    type: hysteria2
-    server: 2001:bc8:32d7:17b::17
-    port: 22000
-    password: "dongtaiwang.com"
-    sni: "www.microsoft.com"
+  - name: https://alvin9999.com
+    type: hysteria
+    server: 62.210.70.191 
+    port: 33221
+    auth-str: dongtaiwang.com
+    sni: bing.com
     skip-cert-verify: true
     alpn:
       - h3
-    udp: true
+    protocol: udp
+    up: "11 Mbps"
+    down: "55 Mbps"
 proxy-groups:
   - name: 🚀 节点选择
     type: select
@@ -640,7 +462,6 @@ proxy-groups:
       - https://alvin9999.com
 rules:
   - MATCH,🚀 节点选择
-
 
 
 secret: https://alvin9999.com
@@ -658,16 +479,18 @@ dns:
       - 240.0.0.0/4
       - 0.0.0.0/32
 proxies:
-  - name: https://alvin9999.com                     
-    type: hysteria2
-    server: 2001:bc8:32d7:17b::15
-    port: 22000
-    password: "dongtaiwang.com"
-    sni: "www.microsoft.com"
+  - name: https://alvin9999.com
+    type: hysteria
+    server: 62.210.70.191 
+    port: 33221
+    auth-str: dongtaiwang.com
+    sni: bing.com
     skip-cert-verify: true
     alpn:
       - h3
-    udp: true
+    protocol: udp
+    up: "11 Mbps"
+    down: "55 Mbps"
 proxy-groups:
   - name: 🚀 节点选择
     type: select
@@ -731,7 +554,6 @@ proxy-groups:
       - https://alvin9999.com
 rules:
   - MATCH,🚀 节点选择
-
 
 
 secret: https://alvin9999.com
@@ -749,16 +571,18 @@ dns:
       - 240.0.0.0/4
       - 0.0.0.0/32
 proxies:
-  - name: https://alvin9999.com                     
-    type: hysteria2
-    server: 2001:bc8:32d7:17b::17
-    port: 22000
-    password: "dongtaiwang.com"
-    sni: "www.microsoft.com"
+  - name: https://alvin9999.com
+    type: hysteria
+    server: 62.210.70.191 
+    port: 33221
+    auth-str: dongtaiwang.com
+    sni: bing.com
     skip-cert-verify: true
     alpn:
       - h3
-    udp: true
+    protocol: udp
+    up: "11 Mbps"
+    down: "55 Mbps"
 proxy-groups:
   - name: 🚀 节点选择
     type: select
@@ -822,7 +646,6 @@ proxy-groups:
       - https://alvin9999.com
 rules:
   - MATCH,🚀 节点选择
-
 
 
 secret: https://alvin9999.com
@@ -840,16 +663,18 @@ dns:
       - 240.0.0.0/4
       - 0.0.0.0/32
 proxies:
-  - name: https://alvin9999.com                     
-    type: hysteria2
-    server: 2001:bc8:32d7:17b::10
-    port: 22000
-    password: "dongtaiwang.com"
-    sni: "www.microsoft.com"
+  - name: https://alvin9999.com
+    type: hysteria
+    server: 62.210.70.191 
+    port: 33221
+    auth-str: dongtaiwang.com
+    sni: bing.com
     skip-cert-verify: true
     alpn:
       - h3
-    udp: true
+    protocol: udp
+    up: "11 Mbps"
+    down: "55 Mbps"
 proxy-groups:
   - name: 🚀 节点选择
     type: select
@@ -913,7 +738,6 @@ proxy-groups:
       - https://alvin9999.com
 rules:
   - MATCH,🚀 节点选择
-
 
 
 secret: https://alvin9999.com
@@ -931,16 +755,18 @@ dns:
       - 240.0.0.0/4
       - 0.0.0.0/32
 proxies:
-  - name: https://alvin9999.com                     
-    type: hysteria2
-    server: 2001:bc8:32d7:17b::17
-    port: 22000
-    password: "dongtaiwang.com"
-    sni: "www.microsoft.com"
+  - name: https://alvin9999.com
+    type: hysteria
+    server: 62.210.70.191 
+    port: 33221
+    auth-str: dongtaiwang.com
+    sni: bing.com
     skip-cert-verify: true
     alpn:
       - h3
-    udp: true
+    protocol: udp
+    up: "11 Mbps"
+    down: "55 Mbps"
 proxy-groups:
   - name: 🚀 节点选择
     type: select
@@ -1004,7 +830,6 @@ proxy-groups:
       - https://alvin9999.com
 rules:
   - MATCH,🚀 节点选择
-
 
 
 secret: https://alvin9999.com
@@ -1022,16 +847,18 @@ dns:
       - 240.0.0.0/4
       - 0.0.0.0/32
 proxies:
-  - name: https://alvin9999.com                     
-    type: hysteria2
-    server: 2001:bc8:32d7:17b::13
-    port: 22000
-    password: "dongtaiwang.com"
-    sni: "www.microsoft.com"
+  - name: https://alvin9999.com
+    type: hysteria
+    server: 62.210.70.191 
+    port: 33221
+    auth-str: dongtaiwang.com
+    sni: bing.com
     skip-cert-verify: true
     alpn:
       - h3
-    udp: true
+    protocol: udp
+    up: "11 Mbps"
+    down: "55 Mbps"
 proxy-groups:
   - name: 🚀 节点选择
     type: select
@@ -1096,5 +923,188 @@ proxy-groups:
 rules:
   - MATCH,🚀 节点选择
 
+
+secret: https://alvin9999.com
+mixed-port: 7890
+allow-lan: false
+log-level: info
+dns:
+  enabled: true
+  nameserver:
+    - 119.29.29.29
+    - 223.5.5.5
+  fallback-filter:
+    geoip: false
+    ipcidr:
+      - 240.0.0.0/4
+      - 0.0.0.0/32
+proxies:
+  - name: https://alvin9999.com
+    type: hysteria
+    server: 62.210.70.191 
+    port: 33221
+    auth-str: dongtaiwang.com
+    sni: bing.com
+    skip-cert-verify: true
+    alpn:
+      - h3
+    protocol: udp
+    up: "11 Mbps"
+    down: "55 Mbps"
+proxy-groups:
+  - name: 🚀 节点选择
+    type: select
+    proxies:
+      - ♻️ 自动选择
+      - DIRECT
+      - https://alvin9999.com
+  - name: ♻️ 自动选择
+    type: fallback              
+    url: "https://www.gstatic.com/generate_204"
+    interval: 5
+    proxies:
+      - https://alvin9999.com
+  - name: 🌍 国外媒体
+    type: select
+    proxies:
+      - 🚀 节点选择
+      - ♻️ 自动选择
+      - 🎯 全球直连
+      - https://alvin9999.com
+  - name: 📲 电报信息
+    type: select
+    proxies:
+      - 🚀 节点选择
+      - 🎯 全球直连
+      - https://alvin9999.com
+  - name: Ⓜ️ 微软服务
+    type: select
+    proxies:
+      - 🎯 全球直连
+      - 🚀 节点选择
+      - https://alvin9999.com
+  - name: 🍎 苹果服务
+    type: select
+    proxies:
+      - 🚀 节点选择
+      - 🎯 全球直连
+      - https://alvin9999.com
+  - name: 🎯 全球直连
+    type: select
+    proxies:
+      - DIRECT
+      - 🚀 节点选择
+      - ♻️ 自动选择
+  - name: 🛑 全球拦截
+    type: select
+    proxies:
+      - REJECT
+      - DIRECT
+  - name: 🍃 应用净化
+    type: select
+    proxies:
+      - REJECT
+      - DIRECT
+  - name: 🐟 漏网之鱼
+    type: select
+    proxies:
+      - 🚀 节点选择
+      - 🎯 全球直连
+      - ♻️ 自动选择
+      - https://alvin9999.com
+rules:
+  - MATCH,🚀 节点选择
+
+
+secret: https://alvin9999.com
+mixed-port: 7890
+allow-lan: false
+log-level: info
+dns:
+  enabled: true
+  nameserver:
+    - 119.29.29.29
+    - 223.5.5.5
+  fallback-filter:
+    geoip: false
+    ipcidr:
+      - 240.0.0.0/4
+      - 0.0.0.0/32
+proxies:
+  - name: https://alvin9999.com
+    type: hysteria
+    server: 62.210.70.191 
+    port: 33221
+    auth-str: dongtaiwang.com
+    sni: bing.com
+    skip-cert-verify: true
+    alpn:
+      - h3
+    protocol: udp
+    up: "11 Mbps"
+    down: "55 Mbps"
+proxy-groups:
+  - name: 🚀 节点选择
+    type: select
+    proxies:
+      - ♻️ 自动选择
+      - DIRECT
+      - https://alvin9999.com
+  - name: ♻️ 自动选择
+    type: fallback              
+    url: "https://www.gstatic.com/generate_204"
+    interval: 5
+    proxies:
+      - https://alvin9999.com
+  - name: 🌍 国外媒体
+    type: select
+    proxies:
+      - 🚀 节点选择
+      - ♻️ 自动选择
+      - 🎯 全球直连
+      - https://alvin9999.com
+  - name: 📲 电报信息
+    type: select
+    proxies:
+      - 🚀 节点选择
+      - 🎯 全球直连
+      - https://alvin9999.com
+  - name: Ⓜ️ 微软服务
+    type: select
+    proxies:
+      - 🎯 全球直连
+      - 🚀 节点选择
+      - https://alvin9999.com
+  - name: 🍎 苹果服务
+    type: select
+    proxies:
+      - 🚀 节点选择
+      - 🎯 全球直连
+      - https://alvin9999.com
+  - name: 🎯 全球直连
+    type: select
+    proxies:
+      - DIRECT
+      - 🚀 节点选择
+      - ♻️ 自动选择
+  - name: 🛑 全球拦截
+    type: select
+    proxies:
+      - REJECT
+      - DIRECT
+  - name: 🍃 应用净化
+    type: select
+    proxies:
+      - REJECT
+      - DIRECT
+  - name: 🐟 漏网之鱼
+    type: select
+    proxies:
+      - 🚀 节点选择
+      - 🎯 全球直连
+      - ♻️ 自动选择
+      - https://alvin9999.com
+rules:
+  - MATCH,🚀 节点选择
 
 
